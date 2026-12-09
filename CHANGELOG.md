@@ -1,5 +1,11 @@
 # Änderungen
 
+## 1.2.0
+- **Discord-Stream per Taste:** streamt einen kompletten Monitor (wie „Gesamter Bildschirm“ in Discord), Monitor in der Taste wählbar.
+- Die Taste wird während des Streams zum „Stream beenden“-Knopf, nochmal drücken beendet ihn.
+- Wird der Stream direkt in Discord beendet, springt die Taste von selbst zurück.
+- Braucht keine Discord-Zugangsdaten, nur einen Sprachkanal.
+
 ## 1.1.1
 - **Mikrofon-Taste mit Voicemeeter:** neue Auswahl „Was stummschalten?“ – Windows-Standardmikrofon, alle Mikrofone (auch Voicemeeter-Ausgänge) oder direkt ein Voicemeeter-Eingang (1–5).
 - Taste zeigt den Zustand live, auch wenn direkt in Voicemeeter stummgeschaltet wird.
